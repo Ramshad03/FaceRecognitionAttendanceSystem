@@ -66,7 +66,7 @@ while True:
                 id = studentsIds[matchIndex]
 
                 if counter == 0:
-                    cvzone.putTextRect(imgBackground,'Loading',(275,400))
+                    #cvzone.putTextRect(imgBackground,'Loading',(275,400))
                     cv2.imshow("Face Attendace", imgBackground)
                     cv2.waitKey(1)
                     counter = 1

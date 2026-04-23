@@ -1,7 +1,3 @@
-# ❌ Remove this line - it's wrong and unused
-from encodings.utf_7 import encode
-
-# ✅ Your file should start like this:
 import cv2
 import face_recognition
 import pickle
